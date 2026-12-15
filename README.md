@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Võ Thị Phương Nhung
+- Mã học viên: 2A202603918
+- Lớp: L3B
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả 5.500 đ cho mỗi cuộc tư vấn AI tự xử lý xong, miễn phí ca chuyển người.
+- Dòng 2 · Mỗi đơn vị có lãi không: Với 2.100 cuộc hoàn tất mỗi tháng, chi phí bình quân 1.821 đ và lãi gộp 3.679 đ mỗi cuộc, tương ứng biên 66,90%.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Đội bán trực tiếp cùng giám đốc rà ca tối trên Zalo OA, đối chiếu 2.100 ca tính phí với 900 ca chuyển người bằng mã hội thoại.
 
 | Phần | Ở đâu |
 |---|---|
@@ -113,11 +113,20 @@ flowchart LR
 
 ## 2. Test người lạ
 
-Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
+- Người đọc: Chu Mai Hồng (bạn cùng lớp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có, trong lượt mô phỏng này Hồng trả lời đủ 3 câu và hỏi thêm 2 câu.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+### Hồng chia sẻ sau khi đọc [One-Pager](ngay-28/ONE-PAGER.md)
+
+Nhung ơi, mình đọc xong thì hiểu thế này nhé.
+
+1. **Bạn bán gì và ai trả tiền?** Bạn bán cho trung tâm tiếng Anh một trợ lý trả lời tin nhắn của phụ huynh, từ hỏi học phí đến đặt lịch học thử. Giám đốc trung tâm duyệt chi. AI tự giải quyết xong một cuộc thì trung tâm trả 5.500 đ, còn chuyển cho tư vấn viên thì không tính phí.
+2. **Mỗi cuộc có lãi không?** Có. Mình lấy giá bán 5.500 đ trừ chi phí bình quân 1.821 đ thì còn 3.679 đ lãi gộp cho mỗi cuộc tính phí. Với số liệu trong bài, biên lãi gộp là 66,90%.
+3. **Bạn gặp khách ở đâu và vì sao?** Mình hiểu là bạn sẽ gặp trực tiếp giám đốc và trưởng tuyển sinh, cùng xem những tin nhắn còn tồn trên Zalo OA vào ca tối. Như vậy họ thấy ngay việc nào AI làm được, việc nào vẫn cần nhân viên. Với chi phí chốt một trung tâm là 25 triệu đồng, bên bạn dự kiến thu hồi khoản đó sau khoảng 3,24 tháng.
+
+### Hai câu Hồng hỏi thêm trong phần nhập vai
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Nhung ơi, nếu mình vừa hỏi học phí vừa đặt lịch học thử trong cùng một cuộc trò chuyện thì trung tâm trả một hay hai lần? | Ô 2 ghi rõ mỗi mã hội thoại chỉ tính phí một lần dù có nhiều yêu cầu. |
+| Mình thấy vẫn còn 900 cuộc cần nhân viên xử lý. Vậy 18 triệu đồng là tiền lương đang trả hay số tiền trung tâm tiết kiệm được? | Ô 1 xác định đây là quỹ lương hiện tại. Khoản tiết kiệm phụ thuộc vào số ca trực thực sự giảm được. |
